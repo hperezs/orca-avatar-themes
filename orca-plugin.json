@@ -3,7 +3,7 @@
   "id": "avatar-themes",
   "publisher": "hperezs",
   "name": "Avatar Themes",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "execution": "data",
   "description": "High-contrast Orca themes inspired by Avatar: The Last Airbender scenes, featuring hand-picked scene palettes, matching terminal themes, and subtle animated backdrops.",
   "license": "MIT",
@@ -22,6 +22,11 @@
         "id": "night-pavilion",
         "title": "Night Pavilion",
         "path": "themes/night-pavilion.json"
+      },
+      {
+        "id": "republic-city",
+        "title": "Republic City",
+        "path": "themes/republic-city.json"
       }
     ],
     "terminalThemes": [
@@ -34,6 +39,11 @@
         "id": "night-pavilion",
         "title": "Night Pavilion",
         "path": "terminal/night-pavilion.json"
+      },
+      {
+        "id": "republic-city",
+        "title": "Republic City",
+        "path": "terminal/republic-city.json"
       }
     ]
   },
