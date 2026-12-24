@@ -1,0 +1,31 @@
+{
+  "manifestVersion": 2,
+  "id": "avatar-themes",
+  "publisher": "hperezs",
+  "name": "Avatar Themes",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "High-contrast Orca themes inspired by Avatar: The Last Airbender scenes, featuring hand-picked scene palettes, matching terminal themes, and subtle animated backdrops.",
+  "license": "MIT",
+  "repository": "https://github.com/hperezs/orca-avatar-themes",
+  "engines": {
+    "orca": ">=1.4.254"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "mossy-stone-steps",
+        "title": "Mossy Stone Steps",
+        "path": "themes/mossy-stone-steps.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "mossy-stone-steps",
+        "title": "Mossy Stone Steps",
+        "path": "terminal/mossy-stone-steps.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
