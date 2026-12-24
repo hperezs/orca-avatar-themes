@@ -8,10 +8,10 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(REPO_ROOT, "assets")
 os.makedirs(OUT_DIR, exist_ok=True)
 
-SRC_IMAGE = r"C:\Users\hpere\OneDrive\Pictures\Avatar Aang Wallpapers\03_mossy_stone_steps.png"
+SRC_IMAGE = r"C:\Users\hpere\OneDrive\Pictures\Avatar Aang Wallpapers\03_mossy_stone_steps_sharp.png"
 
-# Preserve native 2.39:1 cinemascope aspect ratio at full 1920px width (1920x804 = 1.54M px <= 2.3M Orca max)
-W, H = 1920, 804
+# Preserve native 2.39:1 cinemascope aspect ratio near Orca's 2.3M px max (2320x972 = 2.255M px <= 2.3M)
+W, H = 2320, 972
 FPS = 24
 DURATION = 24  # seconds, seamless loop
 N_FRAMES = FPS * DURATION

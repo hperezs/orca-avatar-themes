@@ -3,7 +3,7 @@
   "id": "avatar-themes",
   "publisher": "hperezs",
   "name": "Avatar Themes",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "execution": "data",
   "description": "High-contrast Orca themes inspired by Avatar: The Last Airbender scenes, featuring hand-picked scene palettes, matching terminal themes, and subtle animated backdrops.",
   "license": "MIT",
@@ -17,6 +17,11 @@
         "id": "mossy-stone-steps",
         "title": "Mossy Stone Steps",
         "path": "themes/mossy-stone-steps.json"
+      },
+      {
+        "id": "night-pavilion",
+        "title": "Night Pavilion",
+        "path": "themes/night-pavilion.json"
       }
     ],
     "terminalThemes": [
@@ -24,6 +29,11 @@
         "id": "mossy-stone-steps",
         "title": "Mossy Stone Steps",
         "path": "terminal/mossy-stone-steps.json"
+      },
+      {
+        "id": "night-pavilion",
+        "title": "Night Pavilion",
+        "path": "terminal/night-pavilion.json"
       }
     ]
   },
